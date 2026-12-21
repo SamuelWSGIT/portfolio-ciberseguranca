@@ -36,6 +36,6 @@ export default function Home() {
       <div><p className="eyebrow"><span>02</span> / VISÃO GERAL</p><h2 id="map-callout-title">Como tudo se conecta</h2><p>Explore a relação entre impacto, MITRE ATT&CK, controles do NIST e decisões de triagem.</p><Link className="button button-secondary" to="/mapa-mental">Abrir mapa interativo <span aria-hidden="true">→</span></Link></div>
       <div className="mini-map" aria-hidden="true"><i /><i /><i /><i /><b>SOC</b></div>
     </section>
-    <section className="method"><p className="eyebrow"><span>03</span> / LIMITE DO TRABALHO</p><h2>Defesa com evidências.</h2><p>As peças usam fontes públicas e exemplos sintéticos. O foco é explicar o raciocínio defensivo: o que verificar, quando escalar e quais controles priorizar.</p></section>
+    <section className="method"><p className="eyebrow"><span>03</span> / LIMITE DO TRABALHO</p><h2>Defesa com evidências.</h2><p>As peças usam fontes públicas e exemplos sintéticos. O foco é explicar o raciocínio defensivo: o que verificar, quando escalar e quais controles priorizar.</p><Link className="button button-secondary" to="/glossario">Consultar glossário <span aria-hidden="true">→</span></Link></section>
   </div>
 }

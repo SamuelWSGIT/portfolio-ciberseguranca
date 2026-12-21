@@ -6,7 +6,7 @@ export default function Shell() {
   const { pathname } = useLocation()
   const main = useRef<HTMLElement>(null)
   useEffect(() => {
-    document.title = (pathname === '/' ? 'Portfólio Blue Team' : pathname === '/mapa-mental' ? 'Mapa mental' : pathname.startsWith('/casos/') ? 'Caso C&M Software' : pathname.startsWith('/laboratorio/') ? 'Triagem SOC' : 'Página não encontrada') + ' | Samuel Almeida'
+    document.title = (pathname === '/' ? 'Portfólio Blue Team' : pathname === '/glossario' ? 'Glossário' : pathname === '/mapa-mental' ? 'Mapa mental' : pathname.startsWith('/casos/') ? 'Caso C&M Software' : pathname.startsWith('/laboratorio/') ? 'Triagem SOC' : 'Página não encontrada') + ' | Samuel Almeida'
     window.scrollTo(0, 0)
     main.current?.focus({ preventScroll: true })
   }, [pathname])
@@ -19,6 +19,7 @@ export default function Shell() {
         <NavLink to="/casos/cm-software">Caso C&M</NavLink>
         <NavLink to="/laboratorio/triagem">Laboratório</NavLink>
         <NavLink to="/mapa-mental">Mapa mental</NavLink>
+        <NavLink to="/glossario">Glossário</NavLink>
       </nav>
     </div></header>
     <main id="conteudo" ref={main} tabIndex={-1} className="wrap"><Outlet /></main>

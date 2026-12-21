@@ -5,6 +5,7 @@ import report from '../../../01-analise-incidente-cm/README.md?raw'
 import triage from '../../../01-analise-incidente-cm/triagem-soc.md?raw'
 import layer from '../../../01-analise-incidente-cm/attack-layer.json?url'
 import matrix from '../../../01-analise-incidente-cm/attack-matriz.png'
+import GlossaryLinks from '../../components/GlossaryLinks'
 import caseArt from '../../assets/case.svg'
 import labArt from '../../assets/lab.svg'
 import './style.css'
@@ -14,6 +15,7 @@ export default function Case({ lab = false }: { lab?: boolean }) {
     <Link className="back" to="/">← Voltar ao portfólio</Link>
     <p className="eyebrow">{lab ? '02 / CENÁRIO SINTÉTICO' : '01 / ESTUDO DE CASO'}</p>
     <img className="article-banner" src={lab ? labArt : caseArt} alt="" width={680} height={330} />
+    <GlossaryLinks terms={lab ? ['SOC', 'Triagem', 'Alerta', 'Falso positivo', 'Contenção'] : ['Tríade CIA', 'MITRE ATT&CK', 'NIST CSF 2.0', 'Credencial legítima', 'CVE']} />
     <Markdown skipHtml remarkPlugins={[remarkGfm]} urlTransform={(url, key) => {
       if (key === 'src') return url === 'attack-matriz.png' ? matrix : ''
       if (url === 'triagem-soc.md') return '#/laboratorio/triagem'

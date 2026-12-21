@@ -1,0 +1,7 @@
+.glossary-links { margin: 1.2rem 0; padding: .7rem 1rem .85rem; border: 1px solid #51415e; border-radius: 12px; background: #1a1624 }
+.glossary-links p { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem .9rem; margin: 0 0 .45rem }
+.glossary-links p a { color: var(--lilac); font-size: .86rem }
+.glossary-links ul { display: flex; flex-wrap: wrap; gap: .35rem; padding: 0; margin: 0; list-style: none }
+.glossary-links ul li { margin: 0 }
+.glossary-links li a { display: inline-flex; align-items: center; min-height: 40px; padding: .25rem .7rem; color: var(--paper); border: 1px solid #504259; border-radius: 999px; font: .78rem/1.35 var(--mono); text-decoration: none }
+.glossary-links li a:hover { color: var(--accent); border-color: var(--accent) }
