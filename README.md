@@ -32,3 +32,9 @@ Design estático, sem coleta de dados, chaves, analytics ou backend. Consulte [S
 ## Contato
 
 [Perfil no GitHub](https://github.com/SamuelWSGIT).
+
+### Mapa mental e aparência
+
+A rota `#/mapa-mental` conecta aos estudos quatro ramos: **impacto**, **comportamento**, **controles** e **triagem**. Os ramos podem ser selecionados por teclado. O retrato SOC é reaproveitado do [portfólio principal](https://github.com/SamuelWSGIT/Portfolio); as capas em SVG foram feitas para este projeto e são ilustrativas.
+
+Além do GitHub Pages, o repositório está preparado para importação na **Vercel**: o arquivo `vercel.json` configura o build e cabeçalhos HTTP de segurança. Ambos os destinos servem o conteúdo estático e usam as mesmas rotas com hash.

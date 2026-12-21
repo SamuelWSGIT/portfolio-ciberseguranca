@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330">
+<defs><linearGradient id="bg"><stop stop-color="#101c2e"/><stop offset="1" stop-color="#18152f"/></linearGradient><linearGradient id="wave"><stop stop-color="#76ddf4"/><stop offset="1" stop-color="#cba5ff"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#83c7ff" stroke-opacity=".12"/></pattern></defs>
+<path fill="url(#bg)" d="M0 0h680v330H0z"/><path fill="url(#grid)" d="M0 0h680v330H0z"/>
+<g fill="#111b31" stroke="#5080a3"><rect x="141" y="69" width="402" height="190" rx="15"/><path d="M141 104h402" opacity=".65"/></g>
+<g fill="#76ddf4"><circle cx="160" cy="87" r="3"/><circle cx="172" cy="87" r="3" opacity=".65"/><circle cx="184" cy="87" r="3" opacity=".35"/></g>
+<path d="M168 173h52l19-21 25 34 35-62 27 80 24-46 24 15h36l19-35 32 50 17-15h37" fill="none" stroke="url(#wave)" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#76ddf4"><circle cx="299" cy="124" r="4"/><circle cx="429" cy="138" r="4"/><circle cx="515" cy="173" r="4"/></g>
+<g fill="#4c6389"><rect x="169" y="221" width="154" height="4" rx="2"/><rect x="169" y="232" width="103" height="4" rx="2"/></g>
+<g transform="translate(476 214)" fill="#211937" stroke="#cba5ff"><rect width="112" height="59" rx="9"/><circle cx="25" cy="28" r="10" fill="none"/><path d="m20 28 4 4 7-8m14 2h51m-51 10h35" fill="none" stroke-linecap="round"/></g>
+<g fill="#a9deff" font-family="monospace" font-size="11" letter-spacing="3"><text x="30" y="43">02 / LABORATÓRIO</text><text x="30" y="299">SINAL • TRIAGEM</text></g>
+</svg>

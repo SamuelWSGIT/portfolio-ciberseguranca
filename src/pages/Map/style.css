@@ -1,0 +1,2 @@
+.map-page { max-width: 960px; padding-block: 2.4rem 4rem; margin-inline: auto }
+.map-page h1 { font-size: clamp(2.6rem,7vw,5.1rem); letter-spacing: -.065em; margin: .15em 0 .23em }

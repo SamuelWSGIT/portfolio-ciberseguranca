@@ -1,0 +1,23 @@
+.mind-graph { position: relative; display: grid; grid-template-columns: 1fr .79fr 1fr; grid-template-rows: repeat(2, minmax(115px,auto)); align-items: center; gap: 1rem; padding: 1.4rem clamp(1rem,4vw,2.5rem); background: repeating-linear-gradient(90deg,transparent 0 25px,#b9a4ed12 25px 26px),repeating-linear-gradient(0deg,transparent 0 25px,#b9a4ed12 25px 26px),radial-gradient(ellipse at center,#271e3b,#12121f 73%); border: 1px solid #4b3e60; border-radius: 20px; isolation: isolate }
+.mind-lines { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; fill: none; stroke-width: 2; pointer-events: none }
+.mind-lines path { vector-effect: non-scaling-stroke; stroke-dasharray: 4 6; opacity: .65 }
+.line-impacto { stroke: var(--accent) }.line-ameaca { stroke: var(--coral) }.line-controles { stroke: var(--lilac) }.line-triagem { stroke: var(--cool) }
+.mind-hub { grid-area: 1/2/3/3; place-self: center; text-align: center; border: 1px solid var(--lilac); border-radius: 18px; background: #201a32; width: min(100%,11.1rem); padding: .9rem .45rem; box-shadow: 0 0 32px #ab85ff32 }
+.mind-hub span { display: block; color: var(--lilac); font: 700 .69rem/1.5 var(--mono); letter-spacing: .12em }
+.mind-hub strong { display: block; font-size: clamp(1.05rem,3vw,1.5rem); line-height: 1.15; margin-top: .25rem }
+.mind-node { text-align: left; min-width: 0; font: inherit; color: var(--paper); cursor: pointer; border: 1px solid #5a4c68; border-radius: 12px; background: #191724; padding: .8rem .9rem; transition: background-color .2s,border-color .2s,box-shadow .2s }
+.mind-node:hover,.mind-node[aria-pressed="true"] { border-color: var(--branch); background: #262034; box-shadow: 0 0 18px color-mix(in srgb,var(--branch) 21%,transparent) }
+.node-impacto,.detail-impacto { --branch: var(--accent) }.node-ameaca,.detail-ameaca { --branch: var(--coral) }.node-controles,.detail-controles { --branch: var(--lilac) }.node-triagem,.detail-triagem { --branch: var(--cool) }
+.node-impacto { grid-area: 1/1 }.node-ameaca { grid-area: 1/3 }.node-controles { grid-area: 2/1 }.node-triagem { grid-area: 2/3 }
+.node-number { display: block; color: var(--branch); font: 700 .7rem/1.4 var(--mono); overflow-wrap: anywhere }
+.mind-node strong { font-size: clamp(.97rem,2.7vw,1.29rem); overflow-wrap: anywhere }
+.mind-detail { border: 1px solid var(--line); border-left: 3px solid var(--branch); border-radius: 12px; background: var(--surface); padding: 1rem 1.25rem 1.3rem; margin-top: 1rem }
+.mind-detail .eyebrow { color: var(--branch) }
+.mind-detail h2 { font-size: 1.7rem }
+.mind-detail p:not(.eyebrow) { color: var(--muted); max-width: 72ch }
+@media (max-width: 610px) {
+  .mind-graph { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: .65rem }
+  .mind-hub { grid-area: auto; grid-column: 1/-1; margin-bottom: .35rem }
+  .mind-node { grid-area: auto; min-height: 68px; padding: .55rem .65rem }
+  .mind-lines { display: none }
+}
