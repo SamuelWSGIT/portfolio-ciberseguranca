@@ -1,0 +1,12 @@
+.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:3rem;align-items:center;padding-block:clamp(3rem,8vw,6.5rem);border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(3rem,8vw,6.2rem);line-height:.98;letter-spacing:-.068em;margin:.45em 0 .3em;max-width:9ch}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero-lead{max-width:47ch;font-size:1.12rem;color:var(--muted)}
+.button{display:inline-flex;gap:1rem;align-items:center;background:var(--accent);color:#09231f;text-decoration:none;font-weight:750;border-radius:6px;padding:.65rem 1rem;margin-top:.6rem}
+.signal{padding:1.35rem;border-radius:12px;border:1px solid var(--line);background:linear-gradient(145deg,#172b2d,#101d20)}
+.dot{width:.55rem;height:.55rem;border-radius:50%;display:inline-block;background:var(--accent);margin-right:.3rem;box-shadow:0 0 12px #70e5c6aa}
+.signal dl>div{display:flex;gap:1rem;border-top:1px solid var(--line);padding:.75rem 0}
+.signal dt{font-family:monospace;color:var(--accent)}.signal dd{margin:0}
+.signal>p:last-child,.method p:last-child{color:var(--muted)}
+.work,.method{padding-block:2.8rem}.cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.method{border-top:1px solid var(--line)}.method p:last-child{max-width:65ch}
+@media(max-width:700px){.hero,.cards{grid-template-columns:1fr}.hero{gap:1.75rem}}

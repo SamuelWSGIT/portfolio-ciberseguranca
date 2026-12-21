@@ -1,0 +1,12 @@
+{
+  "name":"Caso C&M Software",
+  "versions":{"navigator":"5.2.0","layer":"4.5"},
+  "domain":"enterprise-attack",
+  "description":"Mapeamento defensivo de fatos públicos e hipóteses analíticas. Não é laudo forense.",
+  "techniques":[
+    {"techniqueID":"T1650","tactic":"resource-development","color":"#f5c882","comment":"Hipótese analítica: aquisição de acesso segundo investigações divulgadas.","enabled":true},
+    {"techniqueID":"T1078","tactic":"initial-access","color":"#8de4d2","comment":"Uso de credencial legítima conforme reportado; sem logs para validar a sequência.","enabled":true},
+    {"techniqueID":"T1657","tactic":"impact","color":"#8de4d2","comment":"Transferências financeiras não autorizadas reportadas.","enabled":true}
+  ],
+  "legendItems":[{"label":"Comportamento reportado","color":"#8de4d2"},{"label":"Hipótese analítica","color":"#f5c882"}]
+}
